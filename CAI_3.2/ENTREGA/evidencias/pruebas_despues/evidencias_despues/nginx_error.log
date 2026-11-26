@@ -1,0 +1,66 @@
+2026/11/26 15:12:12 [notice] 19053#19053: using the "epoll" event method
+2026/11/26 15:12:12 [notice] 19053#19053: nginx/1.18.0 (Ubuntu)
+2026/11/26 15:12:12 [notice] 19053#19053: OS: Linux 6.8.0-138-generic
+2026/11/26 15:12:12 [notice] 19053#19053: getrlimit(RLIMIT_NOFILE): 1024:1048576
+2026/11/26 15:12:12 [notice] 19054#19054: start worker processes
+2026/11/26 15:12:12 [notice] 19054#19054: start worker process 19055
+2026/11/26 15:12:14 [info] 19055#19055: *1 client sent no required SSL certificate while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:14 [info] 19055#19055: *2 client sent no required SSL certificate while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:14 [info] 19055#19055: *3 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:15 [info] 19055#19055: *5 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:15 [info] 19055#19055: *7 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:15 [info] 19055#19055: *9 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:15 [info] 19055#19055: *10 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *11 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *12 client SSL certificate verify error: (21:unable to verify the first certificate) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *13 client SSL certificate verify error: (21:unable to verify the first certificate) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *14 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *15 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *16 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *17 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:15 [info] 19055#19055: *18 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:15 [info] 19055#19055: *20 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:53 [info] 19055#19055: *21 client sent no required SSL certificate while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *22 client sent no required SSL certificate while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *23 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:53 [info] 19055#19055: *25 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:53 [info] 19055#19055: *27 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:53 [info] 19055#19055: *29 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:53 [info] 19055#19055: *30 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *31 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *32 client SSL certificate verify error: (21:unable to verify the first certificate) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *33 client SSL certificate verify error: (21:unable to verify the first certificate) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *34 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *35 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *36 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *37 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:12:53 [info] 19055#19055: *38 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:12:53 [info] 19055#19055: *40 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:48 [notice] 19054#19054: signal 15 (SIGTERM) received from 19523, exiting
+2026/11/26 15:13:48 [notice] 19055#19055: exiting
+2026/11/26 15:13:48 [notice] 19055#19055: exit
+2026/11/26 15:13:48 [notice] 19054#19054: signal 17 (SIGCHLD) received from 19055
+2026/11/26 15:13:48 [notice] 19054#19054: worker process 19055 exited with code 0
+2026/11/26 15:13:48 [notice] 19054#19054: exit
+2026/11/26 15:13:52 [notice] 19682#19682: using the "epoll" event method
+2026/11/26 15:13:52 [notice] 19682#19682: nginx/1.18.0 (Ubuntu)
+2026/11/26 15:13:52 [notice] 19682#19682: OS: Linux 6.8.0-138-generic
+2026/11/26 15:13:52 [notice] 19682#19682: getrlimit(RLIMIT_NOFILE): 1024:1048576
+2026/11/26 15:13:52 [notice] 19683#19683: start worker processes
+2026/11/26 15:13:52 [notice] 19683#19683: start worker process 19684
+2026/11/26 15:13:54 [info] 19684#19684: *1 client sent no required SSL certificate while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *2 client sent no required SSL certificate while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *3 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:54 [info] 19684#19684: *5 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:54 [info] 19684#19684: *7 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:54 [info] 19684#19684: *9 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:54 [info] 19684#19684: *10 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *11 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *12 client SSL certificate verify error: (21:unable to verify the first certificate) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *13 client SSL certificate verify error: (21:unable to verify the first certificate) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *14 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *15 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *16 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /rrhh HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *17 client SSL certificate verify error: (3:unable to get certificate CRL) while reading client request headers, client: 127.0.0.1, server: localhost, request: "GET /finanzas HTTP/1.1", host: "localhost:8443"
+2026/11/26 15:13:54 [info] 19684#19684: *18 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:54 [info] 19684#19684: *20 client 127.0.0.1 closed keepalive connection

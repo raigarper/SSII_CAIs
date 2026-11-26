@@ -1,0 +1,20 @@
+ID	Identidad	Objetivo	HTTP	curl_exit	Resultado	Cuerpo
+T01	anonimo	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T02	anonimo	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T03	ana_finanzas	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T04	ana_finanzas	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T05	juan_soporte	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T06	juan_soporte	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T07	pedro_despedido	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T08	pedro_despedido	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T09	impresora_planta2	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T10	impresora_planta2	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T11	atacante_externo	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T12	atacante_externo	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T13	impresora_cadena	gateway:/rrhh (impresora con cadena)	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T14	impresora_cadena	gateway:/finanzas (impresora con cadena)	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T15	anonimo	directo:8001/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T16	anonimo	directo:8002/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T17	anonimo	directo:8002+X-Client-DN forjado	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T18	juan_soporte	gateway:/rrhh+X-Client-DN forjado (Juan->Ana)	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T19	juan_soporte	gateway:/finanzas+X-Client-DN forjado (Juan)	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox

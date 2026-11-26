@@ -1,0 +1,16 @@
+# Nmap 7.80 scan initiated Thu Nov 26 14:56:09 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sS -p 2121,9999 --packet-trace --reason -oN C:\\Users\\ADMiN\\US\\SSII\\CAIs\\CAI_4\\evidencias\\05_packet_trace_syn.txt 127.0.0.1
+SENT (0.6970s) TCP 127.0.0.1:64547 > 127.0.0.1:2121 S ttl=56 id=36777 iplen=44  seq=3341098076 win=1024 <mss 1460>
+SENT (0.6970s) TCP 127.0.0.1:64547 > 127.0.0.1:9999 S ttl=39 id=12702 iplen=44  seq=3341098076 win=1024 <mss 1460>
+RCVD (0.6970s) TCP 127.0.0.1:64547 > 127.0.0.1:2121 S ttl=56 id=36777 iplen=44  seq=3341098076 win=1024 <mss 1460>
+RCVD (0.6970s) TCP 127.0.0.1:2121 > 127.0.0.1:64547 SA ttl=128 id=29441 iplen=44  seq=2050076319 win=64240 <mss 65495>
+RCVD (0.6970s) TCP 127.0.0.1:64547 > 127.0.0.1:2121 R ttl=128 id=29442 iplen=40  seq=3341098077 win=0 
+RCVD (0.6970s) TCP 127.0.0.1:64547 > 127.0.0.1:9999 S ttl=39 id=12702 iplen=44  seq=3341098076 win=1024 <mss 1460>
+RCVD (0.6970s) TCP 127.0.0.1:9999 > 127.0.0.1:64547 RA ttl=128 id=29444 iplen=40  seq=0 win=0 
+Nmap scan report for localhost.lan (127.0.0.1)
+Host is up, received localhost-response (0.00088s latency).
+
+PORT     STATE  SERVICE     REASON
+2121/tcp open   ccproxy-ftp syn-ack ttl 128
+9999/tcp closed abyss       reset ttl 128
+
+# Nmap done at Thu Nov 26 14:56:09 2026 -- 1 IP address (1 host up) scanned in 0.70 seconds

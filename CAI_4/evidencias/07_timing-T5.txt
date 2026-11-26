@@ -1,0 +1,6 @@
+# Nmap 7.80 scan initiated Thu Nov 26 15:07:29 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -T5 -sS -p 1-100 -oN C:\\Users\\ADMiN\\US\\SSII\\CAIs\\CAI_4\\evidencias\\07_timing-T5.txt 127.0.0.1
+Nmap scan report for localhost.lan (127.0.0.1)
+Host is up (0.00016s latency).
+All 100 scanned ports on localhost.lan (127.0.0.1) are closed
+
+# Nmap done at Thu Nov 26 15:07:30 2026 -- 1 IP address (1 host up) scanned in 0.72 seconds

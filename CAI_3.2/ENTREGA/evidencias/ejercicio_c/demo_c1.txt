@@ -1,0 +1,15 @@
+# Gateway con politica de roles externa (nginx_rbac.conf + rbac/roles.map)
+Serie de los certificados (no cambian durante la demo):
+   ana_finanzas serial=serial=1000 sha1=FF:A0:84:4C:FA:3A:D2:A1:18:62:08:07:54:44:2B:34:DF:4C:05:F3
+   juan_soporte serial=serial=1001 sha1=9A:D4:60:7E:0D:81:63:CB:5D:42:C6:34:53:64:71:19:9B:D0:B3:08
+== Estado inicial: roles.map  (ana=finanzas, juan=soporte)
+   ana_finanzas   GET /finanzas  -> HTTP 200
+   juan_soporte   GET /finanzas  -> HTTP 403
+== Cambio de departamento: ana -> soporte, juan -> finanzas (solo se edita rbac/roles.map + reload)
+   ana_finanzas   GET /finanzas  -> HTTP 403
+   juan_soporte   GET /finanzas  -> HTTP 200
+== Baja de rol: juan sin entrada en roles.map (minimo privilegio por defecto)
+   juan_soporte   GET /finanzas  -> HTTP 403
+   juan_soporte   GET /rrhh      -> HTTP 200
+== Restauracion
+   gateway original (OU) restaurado

@@ -1,0 +1,3 @@
+-T2 (100 puertos) -> 41,0s
+-T3 (100 puertos) -> 0,7s
+-T5 (100 puertos) -> 0,7s

@@ -1,0 +1,6 @@
+# PoC apartado c.1 - Desacople identidad (certificado) / permisos (roles).
+# El certificado solo prueba QUIEN eres (CN). El rol vive aqui y se cambia con
+# `nginx -s reload`, sin reemitir ni revocar el certificado del empleado.
+# Formato: <CN del certificado>   <rol>;
+ana.garcia   finanzas;
+juan.perez   soporte;

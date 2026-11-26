@@ -1,0 +1,11 @@
+# Nmap 7.80 scan initiated Thu Nov 26 14:51:54 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sT -p 2121,2222,8080,9999 -oN C:\\Users\\ADMiN\\US\\SSII\\CAIs\\CAI_4\\evidencias\\01_connect.txt 127.0.0.1
+Nmap scan report for localhost.lan (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE    SERVICE
+2121/tcp open     ccproxy-ftp
+2222/tcp open     EtherNetIP-1
+8080/tcp open     http-proxy
+9999/tcp filtered abyss
+
+# Nmap done at Thu Nov 26 14:51:55 2026 -- 1 IP address (1 host up) scanned in 1.97 seconds

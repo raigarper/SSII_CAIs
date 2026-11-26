@@ -1,0 +1,13 @@
+== 1. Estado inicial
+   15:15:29  juan_soporte   GET /rrhh    -> HTTP 200
+== 2. Se revoca a juan en la PKI y se regenera crl.pem, PERO sin recargar nginx
+Revoking Certificate 1001.
+   crl.pem actualizada en disco: 2 certificado(s) revocado(s)
+   15:15:29  juan_soporte   GET /rrhh    -> HTTP 200
+   => VENTANA DE EXPOSICION: el certificado esta revocado pero el gateway aun lo acepta
+== 3. nginx -s reload (relee la CRL)
+   15:15:30  juan_soporte   GET /rrhh    -> HTTP 400
+== 4. Ana (no revocada) sigue funcionando
+   15:15:30  ana_finanzas   GET /rrhh    -> HTTP 200
+== 5. Motivo registrado en el log de error
+20197#20197: *5 client SSL certificate verify error: (23:certificate revoked) while reading client request headers, client: 127.0.0.1, server: localho

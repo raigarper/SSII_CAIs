@@ -1,0 +1,6 @@
+
+Microservicio RRHH escuchando en 127.0.0.1:8001...
+127.0.0.1 gateway_ok=True dn="CN=ana.garcia,OU=Finanzas,O=Hospital_Insegus,C=ES" serial=1000 "GET /rrhh HTTP/1.0" 200 -
+127.0.0.1 gateway_ok=True dn="CN=juan.perez,OU=Soporte,O=Hospital_Insegus,C=ES" serial=1001 "GET /rrhh HTTP/1.0" 200 -
+127.0.0.1 gateway_ok=False dn="-" serial=- "GET /rrhh HTTP/1.1" 403 -
+127.0.0.1 gateway_ok=True dn="CN=juan.perez,OU=Soporte,O=Hospital_Insegus,C=ES" serial=1001 "GET /rrhh HTTP/1.0" 200 -

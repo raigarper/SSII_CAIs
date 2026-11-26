@@ -1,0 +1,12 @@
+Asunto: CAI 4 - Propuesta de tema (ST-2) - Nmap
+
+Buenos dias profesor:
+
+Somos el Security Team 2 y queremos proponer para la CAI 4 un trabajo practico sobre Nmap (escaneo de redes y puertos).
+
+Planteamos explicar su funcionamiento (tipos de escaneo, deteccion de servicios, versiones y sistema operativo, y el motor de scripts NSE), demostrarlo en un laboratorio controlado (un objetivo propio en local y scanme.nmap.org, que permite escaneos de prueba, nunca redes de terceros) y analizar la parte defensiva: como detectar y mitigar un escaneo.
+
+Le agradeceriamos su visto bueno.
+
+Un saludo,
+Security Team 2

@@ -1,0 +1,29 @@
+PRACTICA ZTNA ENDURECIDA - Hospital_Insegus (ST-2, CAI 3 Parte 2)
+=================================================================
+
+Requisitos (Linux/WSL2/VM, sin root ni docker): python3 >= 3.8, nginx, openssl, curl.
+  Probado en Ubuntu 22.04: nginx 1.18.0, OpenSSL 3.0.2, Python 3.10.
+  Copiar la carpeta a un directorio personal de Linux (no a /mnt/c) y: chmod +x *.sh
+
+PUESTA EN MARCHA
+  ./generar_pki.sh        Crea ./pki/ (Root, Sub-CAs, certificados, REVOCA a pedro_despedido y publica crl.pem)
+  ./arrancar_entorno.sh   Genera el secreto gateway<->backend (./secrets/), arranca backends (127.0.0.1) y nginx (:8443)
+  python3 cliente_ztna.py Cliente interactivo (6 identidades x 3 recursos)
+  ./pruebas_matriz.sh despues .   Bateria de 19 pruebas -> evidencias_despues/resultados_despues.tsv
+  ./parar_entorno.sh
+
+OPERACION
+  ./revocar_certificado.sh <nombre> [motivo]   Revoca un certificado (p.ej. juan_soporte), regenera las CRL y recarga nginx.
+
+CAMBIOS RESPECTO AL ORIGINAL (etiquetas [FIX-*] en el codigo; detalle en evidencias/auditoria/hallazgos.md)
+  nginx.conf          mTLS obligatorio, confianza solo en chain_empleados.crt, ssl_crl activo, autorizacion por OU+emisor
+                      (403), TLS 1.2/1.3, cabeceras de seguridad, log de auditoria, 404/405 por defecto, limit_req.
+  generar_pki.sh      Servidor emitido por la Root, extensiones X.509 correctas, revocacion de Pedro, CRL de Sub-CA y Root.
+  backend_*.py        Solo 127.0.0.1, exigen X-Gateway-Token (403 si falta), log de auditoria.
+  arrancar_entorno.sh Compatible con nginx 1.18 (sin opcion -e), nginx -t previo, secreto aleatorio 256 bits (600).
+
+APARTADO C (demostraciones)
+  nginx_rbac.conf + rbac/roles.map   c.1: roles desacoplados del certificado. ./demo_c1_roles.sh
+  demo_c2_crl.sh                     c.2: limitacion de la CRL estatica (revoca a juan_soporte; regenerar la PKI despues)
+
+NOTA: ./secrets/ y ./pki/ contienen claves privadas y secretos: se generan en local y NO se incluyen en la entrega.

@@ -1,0 +1,64 @@
+2026/11/26 15:06:24 [notice] 18318#18318: using the "epoll" event method
+2026/11/26 15:06:24 [notice] 18318#18318: nginx/1.18.0 (Ubuntu)
+2026/11/26 15:06:24 [notice] 18318#18318: OS: Linux 6.8.0-138-generic
+2026/11/26 15:06:24 [notice] 18318#18318: getrlimit(RLIMIT_NOFILE): 1024:1048576
+2026/11/26 15:06:24 [notice] 18319#18319: start worker processes
+2026/11/26 15:06:24 [notice] 18319#18319: start worker process 18320
+2026/11/26 15:06:26 [info] 18320#18320: *1 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:26 [info] 18320#18320: *3 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *5 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *7 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *9 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *11 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *13 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *15 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *17 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *19 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *21 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *23 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *25 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:06:27 [info] 18320#18320: *27 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *29 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *31 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *33 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *35 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *37 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *39 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *41 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *43 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *45 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *47 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *49 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *51 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *53 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *55 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *57 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [info] 18320#18320: *59 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:11:35 [notice] 18319#18319: signal 15 (SIGTERM) received from 18814, exiting
+2026/11/26 15:11:35 [notice] 18320#18320: exiting
+2026/11/26 15:11:35 [notice] 18320#18320: exit
+2026/11/26 15:11:35 [notice] 18319#18319: signal 17 (SIGCHLD) received from 18320
+2026/11/26 15:11:35 [notice] 18319#18319: worker process 18320 exited with code 0
+2026/11/26 15:11:35 [notice] 18319#18319: exit
+2026/11/26 15:13:48 [notice] 19534#19534: using the "epoll" event method
+2026/11/26 15:13:48 [notice] 19534#19534: nginx/1.18.0 (Ubuntu)
+2026/11/26 15:13:48 [notice] 19534#19534: OS: Linux 6.8.0-138-generic
+2026/11/26 15:13:48 [notice] 19534#19534: getrlimit(RLIMIT_NOFILE): 1024:1048576
+2026/11/26 15:13:48 [notice] 19535#19535: start worker processes
+2026/11/26 15:13:48 [notice] 19535#19535: start worker process 19536
+2026/11/26 15:13:50 [info] 19536#19536: *1 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *3 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *5 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *7 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *9 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *11 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *13 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *15 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *17 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *19 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *21 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *23 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:50 [info] 19536#19536: *25 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:51 [info] 19536#19536: *27 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:51 [info] 19536#19536: *29 client 127.0.0.1 closed keepalive connection
+2026/11/26 15:13:51 [info] 19536#19536: *31 client 127.0.0.1 closed keepalive connection

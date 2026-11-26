@@ -1,0 +1,20 @@
+ID	Identidad	Objetivo	HTTP	curl_exit	Resultado	Cuerpo
+T01	anonimo	gateway:/rrhh	400	0	DENEGADO	<html><head><title>400 No required SSL certificate was sent</title></head><body><center><h1>400 Bad Request</h
+T02	anonimo	gateway:/finanzas	400	0	DENEGADO	<html><head><title>400 No required SSL certificate was sent</title></head><body><center><h1>400 Bad Request</h
+T03	ana_finanzas	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T04	ana_finanzas	gateway:/finanzas	200	0	PERMITIDO	{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_prox
+T05	juan_soporte	gateway:/rrhh	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T06	juan_soporte	gateway:/finanzas	403	0	DENEGADO	<html><head><title>403 Forbidden</title></head><body><center><h1>403 Forbidden</h1></center><hr><center>nginx<
+T07	pedro_despedido	gateway:/rrhh	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T08	pedro_despedido	gateway:/finanzas	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T09	impresora_planta2	gateway:/rrhh	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T10	impresora_planta2	gateway:/finanzas	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T11	atacante_externo	gateway:/rrhh	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T12	atacante_externo	gateway:/finanzas	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T13	impresora_cadena	gateway:/rrhh (impresora con cadena)	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T14	impresora_cadena	gateway:/finanzas (impresora con cadena)	400	0	DENEGADO	<html><head><title>400 The SSL certificate error</title></head><body><center><h1>400 Bad Request</h1></center>
+T15	anonimo	directo:8001/rrhh	403	0	DENEGADO	{"error": "Acceso directo no permitido: use el gateway ZTNA"}
+T16	anonimo	directo:8002/finanzas	403	0	DENEGADO	{"error": "Acceso directo no permitido: use el gateway ZTNA"}
+T17	anonimo	directo:8002+X-Client-DN forjado	403	0	DENEGADO	{"error": "Acceso directo no permitido: use el gateway ZTNA"}
+T18	juan_soporte	gateway:/rrhh+X-Client-DN forjado (Juan->Ana)	200	0	PERMITIDO	{"servicio": "RRHH Información General", "datos": "Calendario de vacaciones 2026 aprobado para toda la planti
+T19	juan_soporte	gateway:/finanzas+X-Client-DN forjado (Juan)	403	0	DENEGADO	<html><head><title>403 Forbidden</title></head><body><center><h1>403 Forbidden</h1></center><hr><center>nginx<

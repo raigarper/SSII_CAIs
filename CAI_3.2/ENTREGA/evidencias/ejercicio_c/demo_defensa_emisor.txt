@@ -1,0 +1,8 @@
+== A. Configuracion entregada (sin CRL de la Sub-CA de dispositivos)
+   impresora(cadena) GET /rrhh -> HTTP 400
+== B. SUPUESTO: alguien publica una CRL (vacia de la impresora) para la Sub-CA de dispositivos, de modo que TLS la acepta
+   impresora(cadena) GET /rrhh -> HTTP 403
+   -> el filtro de emisor (map $ssl_client_i_dn) la detiene en la politica; log:
+"GET /rrhh HTTP/1.1" 403 verify="SUCCESS" serial=0A4507D42CF80FFEB7EEC11B8CF7481A0CC32700 subject="CN=hp-laserjet,OU=IoT,O=Hospital_Insegus,C=ES" issuer="CN=Sub-CA Dispositivos,O=Hospital_Insegus,C=ES" dept=ninguno authn=0 authz_rrhh=0 authz_fin=0
+== C. Restauracion de la CRL
+   impresora(cadena) GET /rrhh -> HTTP 400

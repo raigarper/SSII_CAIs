@@ -1,0 +1,1 @@
+{"servicio": "Estado Financiero (CONFIDENCIAL)", "datos": "Balance Q4: +4.2M EUR", "usuario_detectado_por_proxy": "Ninguno (Acceso directo sin proxy)"}

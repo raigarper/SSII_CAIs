@@ -1,0 +1,1 @@
+{"error": "Acceso directo no permitido: use el gateway ZTNA"}

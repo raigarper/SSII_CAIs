@@ -1,0 +1,13 @@
+# Nmap 7.80 scan initiated Thu Nov 26 14:56:10 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sT -p 2121,9999 --packet-trace --reason -oN C:\\Users\\ADMiN\\US\\SSII\\CAIs\\CAI_4\\evidencias\\06_packet_trace_connect.txt 127.0.0.1
+CONN (0.7920s) TCP localhost > 127.0.0.1:9999 => Operation now in progress
+CONN (0.7920s) TCP localhost > 127.0.0.1:2121 => Operation now in progress
+CONN (0.7920s) TCP localhost > 127.0.0.1:2121 => Connected
+CONN (1.9030s) TCP localhost > 127.0.0.1:9999 => Operation now in progress
+Nmap scan report for localhost.lan (127.0.0.1)
+Host is up, received localhost-response (0.00s latency).
+
+PORT     STATE    SERVICE     REASON
+2121/tcp open     ccproxy-ftp syn-ack
+9999/tcp filtered abyss       no-response
+
+# Nmap done at Thu Nov 26 14:56:11 2026 -- 1 IP address (1 host up) scanned in 2.01 seconds

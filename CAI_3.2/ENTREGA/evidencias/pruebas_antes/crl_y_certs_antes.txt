@@ -1,0 +1,17 @@
+== ana_finanzas
+subject=C = ES, O = Hospital_Insegus, OU = Finanzas, CN = ana.garcia
+issuer=C = ES, O = Hospital_Insegus, CN = Sub-CA Empleados
+serial=1000
+== pedro_despedido
+subject=C = ES, O = Hospital_Insegus, OU = Finanzas, CN = pedro.ruiz
+issuer=C = ES, O = Hospital_Insegus, CN = Sub-CA Empleados
+serial=1002
+== impresora_planta2
+subject=C = ES, O = Hospital_Insegus, OU = IoT, CN = hp-laserjet
+issuer=C = ES, O = Hospital_Insegus, CN = Sub-CA Dispositivos
+serial=7A3F09B2E38D5D85092651DC5CB56F5A73F86C15
+== atacante_externo
+subject=C = RU, O = EvilCorp, OU = Finanzas, CN = admin
+issuer=C = RU, O = EvilCorp, OU = Finanzas, CN = admin
+serial=48B943652F8E7170928583A40928E373D3F076BF
+0

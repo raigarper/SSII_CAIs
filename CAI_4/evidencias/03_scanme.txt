@@ -1,0 +1,17 @@
+# Nmap 7.80 scan initiated Thu Nov 26 14:52:17 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sS -sV -T4 -F -oN C:\\Users\\ADMiN\\US\\SSII\\CAIs\\CAI_4\\evidencias\\03_scanme.txt scanme.nmap.org
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.18s latency).
+Not shown: 97 closed ports
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)
+53/tcp open  domain  (generic dns response: NOTIMP)
+80/tcp open  http    Apache httpd 2.4.7 ((Ubuntu))
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port53-TCP:V=7.80%I=7%D=11/26%Time=6B08399E%P=i686-pc-windows-windows%r
+SF:(DNSVersionBindReqTCP,20,"\0\x1e\0\x06\x81\x83\0\x01\0\0\0\0\0\0\x07ver
+SF:sion\x04bind\0\0\x10\0\x03")%r(DNSStatusRequestTCP,E,"\0\x0c\0\0\x90\x0
+SF:4\0\0\0\0\0\0\0\0");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 26 14:52:42 2026 -- 1 IP address (1 host up) scanned in 25.45 seconds
